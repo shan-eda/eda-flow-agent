@@ -1,5 +1,7 @@
 # eda-flow-agent（`edaflow`）— 嘉立创 EDA 专业版多 Agent 全流程设计 Skill
 
+[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/)
+
 > **一句话让你的 AI 配好全流程画板 Skill**：直连 **嘉立创 EDA 专业版桌面客户端（V4.1.60+）官方内置原生 CLI（`lceda-pro.exe`）**，**零第三方扩展、零 MCP、零 Node.js 桥接**。  
 > 适配 **Codex / Claude Code / Antigravity / Cursor** 等支持 `SKILL.md` 的 AI 客户端。  
 > 💡 **模型提示**：复杂硬件规划、模块化原理图与手工走线依然是**模型为王**，强烈推荐搭配能力较强的旗舰模型使用。
@@ -113,7 +115,8 @@ python scripts/package_skill.py --output dist/edaflow.skill
 
 ---
 
-## 配套生态
+## 作者与配套生态
 
+- **抖音作者**：**衫识** — [点击打开抖音主页查看更多 AI 画板实战与教程](https://v.douyin.com/PdVHX7_ujO0/)（手机可复制链接打开抖音：`https://v.douyin.com/PdVHX7_ujO0/`）
 - 想同时配齐 **嘉立创 EDA（插件版）+ KiCad + 四要素提示词 Skill**，可参考同组织仓库：[`shan-eda/aipcb`](https://github.com/shan-eda/aipcb)
 - 官方原生 CLI 与 API 参考详见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)
