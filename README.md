@@ -1,6 +1,6 @@
 # eda-flow-agent（`edaflow`）— 嘉立创 EDA 专业版多 Agent 全流程设计 Skill
 
-[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/)
+[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/) [![更新日志](https://img.shields.io/badge/Changelog-v1.0.1-2EA44F?style=flat-square)](./CHANGELOG.md)
 
 > **一句话让你的 AI 配好全流程画板 Skill**：直连 **嘉立创 EDA 专业版桌面客户端（V4.1.60+）官方内置原生 CLI（`lceda-pro.exe`）**，**零第三方扩展、零 MCP、零 Node.js 桥接**。  
 > 适配 **Codex / Claude Code / Antigravity / Cursor** 等支持 `SKILL.md` 的 AI 客户端。  
@@ -15,6 +15,11 @@
 ```text
 去 GitHub 找 shan-eda/eda-flow-agent，按照仓库里的说明帮我把 edaflow Skill 和嘉立创原生 CLI 连接环境一次性配好
 ```
+
+- **已装旧版一键更新**（查看最新改动见 [`CHANGELOG.md`](./CHANGELOG.md)）：
+  ```text
+  帮我从 GitHub 的 shan-eda/eda-flow-agent 拉取最新代码更新本地的 edaflow Skill
+  ```
 
 ### 环境前置要求（极简）
 - **嘉立创 EDA 专业版桌面客户端 V4.1.60+**（内置 `lceda-pro.exe` 原生 CLI；网页版不支持本地 CLI 会话）
@@ -77,6 +82,7 @@
 | [`scripts/eda_bridge.py`](./scripts/eda_bridge.py) | 纯 Python 3.8+ 标准库客户端，封装 `discover` / `sessions` / `probe` / `execute` / `api` / `mode` / `functions` / `validate` |
 | [`scripts/package_skill.py`](./scripts/package_skill.py) | Skill 完整性校验（Frontmatter、相对链接、Python 语法）与 `.skill` 打包脚本 |
 | [`dist/edaflow.skill`](./dist/edaflow.skill) | 预打包的 Skill 离线包（ZIP 格式，解压后顶层目录即 `edaflow/`） |
+| [`CHANGELOG.md`](./CHANGELOG.md) | 版本更新日志（记录各版本修复与新增特性） |
 | [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) | 官方文档与第三方参考链接说明 |
 
 本仓库仅交付可复用 Skill，不包含任何特定板卡工程、历史会话快照、账号凭证或固定工程 ID。

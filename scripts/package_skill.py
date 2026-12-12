@@ -13,6 +13,7 @@ from pathlib import Path
 REQUIRED_ROOT_FILES = (
     "SKILL.md",
     "README.md",
+    "CHANGELOG.md",
     "THIRD_PARTY_NOTICES.md",
     ".gitignore",
     ".gitattributes",
