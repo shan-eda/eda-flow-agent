@@ -1,6 +1,6 @@
 # eda-flow-agent（`edaflow`）— 嘉立创 EDA 专业版多 Agent 全流程设计 Skill
 
-[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/) [![更新日志](https://img.shields.io/badge/Changelog-v1.0.1-2EA44F?style=flat-square)](./CHANGELOG.md)
+[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/) [![更新日志](https://img.shields.io/badge/Changelog-v1.0.2-2EA44F?style=flat-square)](./CHANGELOG.md)
 
 > **一句话让你的 AI 配好全流程画板 Skill**：直连 **嘉立创 EDA 专业版桌面客户端（V4.1.60+）官方内置原生 CLI（`lceda-pro.exe`）**，**零第三方扩展、零 MCP、零 Node.js 桥接**。  
 > 适配 **Codex / Claude Code / Antigravity / Cursor** 等支持 `SKILL.md` 的 AI 客户端。  
@@ -32,7 +32,7 @@
 
 1. **默认开启只读子 Agent 独立盲审（2 必跑 + 2 按需）**：
    - **默认必跑 2 次**：① **原理图完成、导入 PCB 前**（独立查错脚、漏外围、拼写断网与图面标注）；② **布线铺铜完成、导出交付前**（独立查完整 DRC、未连接、网表一致、真实铜线角度、过孔环距与丝印）。
-   - **按复杂度按需调用**：多颗芯片并发比选时调用只读查件子 Agent；双面高密度、带晶振/射频或多模块复杂板在布局定型后额外调用布局审查子 Agent。简单小板不拖泥带水。
+   - **按硬阈值调用**：多颗芯片并发比选时调用只读查件子 Agent；满足任一条件（双面贴片 / 含外置晶振或板载天线 / 器件数 `>= 25` / 含开关电源功率回路）时，布局定型后必跑布局审查子 Agent。极简小板不拖泥带水。
    - 支持在文档顶部按需关闭，若当前客户端不支持子 Agent 则自动降级为主 Agent 按同清单自检。
 2. **三份工作目录活文档驱动**：开画前在项目根部沉淀并全程维护 `DESIGN.md`（顶层白话确认摘要 + 工程详细设计与 PCB 前置策略）、`BOM.csv`（真实查件与参考报价，严禁编造料号或假价格）、`CHECKLIST.md`（带具体位号/网络/线宽的专属检查项）；途中方案或封装有变，一律先同步三文档再改图纸。
 3. **官方原生 CLI 直连 + 现场查文档**：封装脚本 `scripts/eda_bridge.py` 直接调用 `lceda-pro.exe` 与内置 `doc api`，严禁盲猜接口或层枚举；写入前强制校验当前会话、工程与活动文档 UUID。
