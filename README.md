@@ -1,6 +1,6 @@
 # eda-flow-agent（`edaflow`）— 嘉立创 EDA 专业版多 Agent 全流程设计 Skill
 
-[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/) [![更新日志](https://img.shields.io/badge/Changelog-v1.0.2-2EA44F?style=flat-square)](./CHANGELOG.md)
+[![抖音：衫识](https://img.shields.io/badge/抖音-衫识-FE2C55?style=flat-square&logo=tiktok&logoColor=white)](https://v.douyin.com/PdVHX7_ujO0/) [![更新日志](https://img.shields.io/badge/Changelog-v1.0.2-2EA44F?style=flat-square)](./CHANGELOG.md) [![Gitee 国内镜像](https://img.shields.io/badge/Gitee-国内免梯子镜像-C71D23?style=flat-square&logo=gitee&logoColor=white)](https://gitee.com/shan-eda/eda-flow-agent)
 
 > **一句话让你的 AI 配好全流程画板 Skill**：直连 **嘉立创 EDA 专业版桌面客户端（V4.1.60+）官方内置原生 CLI（`lceda-pro.exe`）**，**零第三方扩展、零 MCP、零 Node.js 桥接**。  
 > 适配 **Codex / Claude Code / Antigravity / Cursor** 等支持 `SKILL.md` 的 AI 客户端。  
@@ -10,15 +10,19 @@
 
 ## 一、给使用者：30 秒完成配置
 
-打开你的 AI IDE / 客户端（Codex / Claude Code / Antigravity 等），**直接复制下面这句话发送即可**：
+打开你的 AI IDE / 客户端（Codex / Claude Code / Antigravity 等），**按你的网络环境复制下面任意一句发送即可**：
 
-```text
-去 GitHub 找 shan-eda/eda-flow-agent，按照仓库里的说明帮我把 edaflow Skill 和嘉立创原生 CLI 连接环境一次性配好
-```
-
+- **国内直连免梯子（推荐，走 Gitee 镜像）**：
+  ```text
+  去 Gitee 找 shan-eda/eda-flow-agent（https://gitee.com/shan-eda/eda-flow-agent），按照仓库里的说明帮我把 edaflow Skill 和嘉立创原生 CLI 连接环境一次性配好
+  ```
+- **GitHub 主仓（海外或已配置代理）**：
+  ```text
+  去 GitHub 找 shan-eda/eda-flow-agent，按照仓库里的说明帮我把 edaflow Skill 和嘉立创原生 CLI 连接环境一次性配好
+  ```
 - **已装旧版一键更新**（查看最新改动见 [`CHANGELOG.md`](./CHANGELOG.md)）：
   ```text
-  帮我从 GitHub 的 shan-eda/eda-flow-agent 拉取最新代码更新本地的 edaflow Skill
+  帮我拉取 shan-eda/eda-flow-agent（国内优先走 Gitee 镜像 https://gitee.com/shan-eda/eda-flow-agent）的最新代码，更新本地的 edaflow Skill
   ```
 
 ### 环境前置要求（极简）
@@ -99,6 +103,11 @@
 # Antigravity: ~/.gemini/config/skills/edaflow
 # Claude Code: ~/.claude/skills/edaflow
 # Codex:       ~/.codex/skills/edaflow
+
+# 国内免梯子（Gitee 镜像，推荐）：
+git clone https://gitee.com/shan-eda/eda-flow-agent.git ~/.gemini/config/skills/edaflow
+
+# 或从 GitHub 主仓克隆：
 git clone https://github.com/shan-eda/eda-flow-agent.git ~/.gemini/config/skills/edaflow
 ```
 

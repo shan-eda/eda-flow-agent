@@ -1,6 +1,6 @@
 # INSTALL_FOR_AI — AI Agent 自动配置执行手册
 
-本文件专门面向 **Codex / Claude Code / Antigravity / Cursor** 等 AI Agent。当用户说“去 GitHub 找 `shan-eda/eda-flow-agent`，帮我配好 `edaflow` Skill 和嘉立创原生 CLI 连接环境”时，请严格按以下确定性步骤执行，力求**一次跑通、零卡死、结果清晰可验证**。
+本文件专门面向 **Codex / Claude Code / Antigravity / Cursor** 等 AI Agent。当用户说“去 Gitee / GitHub 找 `shan-eda/eda-flow-agent`，帮我配好 `edaflow` Skill 和嘉立创原生 CLI 连接环境”时，请严格按以下确定性步骤执行，力求**一次跑通、零卡死、结果清晰可验证**。
 
 ---
 
@@ -24,12 +24,16 @@
 
 任选以下最稳妥的方式完成安装（优先方式 A）：
 
-- **方式 A（`git clone`，推荐）**：
-  - 若 `<SKILLS_ROOT>/edaflow` 不存在：
+- **方式 A（`git clone`，推荐，支持国内 Gitee 与 GitHub 双源自动回退）**：
+  - 若 `<SKILLS_ROOT>/edaflow` 不存在：按用户指定的源拉取；若未指定或 GitHub 克隆超时/连接失败，**自动切到国内免梯子 Gitee 镜像**完成克隆（两个仓库内容一致）：
     ```powershell
+    # 国内免梯子镜像（Gitee）：
+    git clone https://gitee.com/shan-eda/eda-flow-agent.git "<SKILLS_ROOT>/edaflow"
+
+    # 或 GitHub 主仓：
     git clone https://github.com/shan-eda/eda-flow-agent.git "<SKILLS_ROOT>/edaflow"
     ```
-  - 若 `<SKILLS_ROOT>/edaflow` 已存在且是 Git 仓库：先向用户说明已有旧版，或确认后执行 `git pull --ff-only` 更新；若是非 Git 目录，不要静默覆盖用户自定义改动，先提醒或备份后再同步。
+  - 若 `<SKILLS_ROOT>/edaflow` 已存在且是 Git 仓库：先向用户说明已有旧版，或确认后执行 `git pull --ff-only` 更新（若原 `origin` 为 GitHub 且网络不通，可临时从 `https://gitee.com/shan-eda/eda-flow-agent.git` 拉取）；若是非 Git 目录，不要静默覆盖用户自定义改动，先提醒或备份后再同步。
 - **方式 B（无 `git` 时，拉取压缩包或逐文件写入）**：
   - 下载仓库 ZIP 或 `dist/edaflow.skill`（本质为标准 ZIP，解压顶层即为 `edaflow/`）并展开到 `<SKILLS_ROOT>/edaflow/`。
 
